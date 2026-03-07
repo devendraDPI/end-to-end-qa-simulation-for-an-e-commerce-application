@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="End-to-End QA Simulation for an E-Commerce Application" parallel="tests" thread-count="1">
+    <listeners>
+        <listener class-name="com.toolshop.framework.utils.TestListener"></listener>
+    </listeners>
+    <test name="Setup Test">
+        <classes>
+            <class name="com.toolshop.framework.tests.SetupTest"></class>
+        </classes>
+    </test>
+    <test name="Flow Test">
+        <classes>
+            <class name="com.toolshop.framework.tests.RegisterTest"></class>
+            <class name="com.toolshop.framework.tests.LoginTest"></class>
+            <class name="com.toolshop.framework.tests.ProductCheckoutTest"></class>
+            <class name="com.toolshop.framework.tests.LogoutTest"></class>
+            <class name="com.toolshop.framework.tests.UserLoginTests"></class>
+            <class name="com.toolshop.framework.tests.SearchProductTests"></class>
+        </classes>
+    </test>
+</suite>

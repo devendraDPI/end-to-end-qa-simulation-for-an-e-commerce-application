@@ -1,0 +1,427 @@
+2026-03-07 23:38:45 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyHomePageUrl
+2026-03-07 23:38:45 [TestNG-tests-1] INFO  HomePage - Navigate to Home Page: https://practicesoftwaretesting.com/
+2026-03-07 23:38:48 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyHomePageUrl
+2026-03-07 23:38:48 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED
+2026-03-07 23:38:49 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyUserRegistration
+2026-03-07 23:38:49 [TestNG-tests-1] INFO  RegisterPage - Navigate to Register Page: https://practicesoftwaretesting.com/auth/register
+2026-03-07 23:38:52 [TestNG-tests-1] INFO  RegisterPage - Enter personal details: First Name [Aarav], Last Name [Sharma], Date Of Birth [1995-08-15], Phone [9876543210], E-Mail [aarav.sharma95@gmail.com]
+2026-03-07 23:38:52 [TestNG-tests-1] INFO  RegisterPage - Typing 'Aarav' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: first_name]'
+2026-03-07 23:38:52 [TestNG-tests-1] INFO  RegisterPage - Typing 'Sharma' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: last_name]'
+2026-03-07 23:38:52 [TestNG-tests-1] INFO  RegisterPage - Typing '1995-08-15' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: dob]'
+2026-03-07 23:38:52 [TestNG-tests-1] INFO  RegisterPage - Typing '9876543210' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: phone]'
+2026-03-07 23:38:52 [TestNG-tests-1] INFO  RegisterPage - Typing '1772906932096aarav.sharma95@gmail.com' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: email]'
+2026-03-07 23:38:52 [TestNG-tests-1] INFO  RegisterPage - Typing 'Aarav@964' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: password]'
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  RegisterPage - Enter address details: Street [24 MG Road, Andheri East], Postal Code [400069], City [Mumbai], State [Maharashtra], Country [India]
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  RegisterPage - Typing '24 MG Road, Andheri East' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: street]'
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  RegisterPage - Typing '400069' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: postal_code]'
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  RegisterPage - Typing 'Mumbai' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: city]'
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  RegisterPage - Typing 'Maharashtra' into element: '[[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> id: state]'
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  DropdownUtil - Select value 'India' from dropdown
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  RegisterPage - Click on Register button
+2026-03-07 23:38:53 [TestNG-tests-1] INFO  RegisterPage - Click on element: [[ChromeDriver: chrome on windows (eed17aae97b512795152ef6cfc26c18e)] -> xpath: //button[contains(@data-test, 'register-submit')]]
+2026-03-07 23:38:56 [TestNG-tests-1] INFO  RegisterPage - User redirected to login page after registration: true
+2026-03-07 23:38:56 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyUserRegistration
+2026-03-07 23:38:57 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyUserLogin
+2026-03-07 23:38:57 [TestNG-tests-1] INFO  HomePage - Navigate to Home Page: https://practicesoftwaretesting.com/
+2026-03-07 23:39:00 [TestNG-tests-1] INFO  HomePage - Navigate to Login Page: [[ChromeDriver: chrome on windows (a28d2af38e7afcb8f01f0a3d87b62ac7)] -> xpath: //a[contains(@href, 'login')]]
+2026-03-07 23:39:00 [TestNG-tests-1] INFO  HomePage - Click on element: [[ChromeDriver: chrome on windows (a28d2af38e7afcb8f01f0a3d87b62ac7)] -> xpath: //a[contains(@href, 'login')]]
+2026-03-07 23:39:00 [TestNG-tests-1] INFO  LoginPage - Log in user with email: customer@practicesoftwaretesting.com
+2026-03-07 23:39:00 [TestNG-tests-1] INFO  LoginPage - Typing 'customer@practicesoftwaretesting.com' into element: '[[ChromeDriver: chrome on windows (a28d2af38e7afcb8f01f0a3d87b62ac7)] -> id: email]'
+2026-03-07 23:39:01 [TestNG-tests-1] INFO  LoginPage - Typing 'welcome01' into element: '[[ChromeDriver: chrome on windows (a28d2af38e7afcb8f01f0a3d87b62ac7)] -> id: password]'
+2026-03-07 23:39:01 [TestNG-tests-1] INFO  LoginPage - Click on element: [[ChromeDriver: chrome on windows (a28d2af38e7afcb8f01f0a3d87b62ac7)] -> xpath: //input[contains(@data-test, 'login-submit')]]
+2026-03-07 23:39:05 [TestNG-tests-1] INFO  HomePage - User profile menu visible: true
+2026-03-07 23:39:05 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyUserLogin
+2026-03-07 23:39:06 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyProductCheckout
+2026-03-07 23:39:06 [TestNG-tests-1] INFO  RegisterPage - Navigate to Register Page: https://practicesoftwaretesting.com/auth/register
+2026-03-07 23:39:10 [TestNG-tests-1] INFO  RegisterPage - Enter personal details: First Name [Aarav], Last Name [Sharma], Date Of Birth [1995-08-15], Phone [9876543210], E-Mail [aarav.sharma95@gmail.com]
+2026-03-07 23:39:10 [TestNG-tests-1] INFO  RegisterPage - Typing 'Aarav' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: first_name]'
+2026-03-07 23:39:10 [TestNG-tests-1] INFO  RegisterPage - Typing 'Sharma' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: last_name]'
+2026-03-07 23:39:10 [TestNG-tests-1] INFO  RegisterPage - Typing '1995-08-15' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: dob]'
+2026-03-07 23:39:10 [TestNG-tests-1] INFO  RegisterPage - Typing '9876543210' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: phone]'
+2026-03-07 23:39:10 [TestNG-tests-1] INFO  RegisterPage - Typing '1772906950079aarav.sharma95@gmail.com' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: email]'
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Typing 'Aarav@964' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: password]'
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Enter address details: Street [24 MG Road, Andheri East], Postal Code [400069], City [Mumbai], State [Maharashtra], Country [India]
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Typing '24 MG Road, Andheri East' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: street]'
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Typing '400069' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: postal_code]'
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Typing 'Mumbai' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: city]'
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Typing 'Maharashtra' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: state]'
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  DropdownUtil - Select value 'India' from dropdown
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Click on Register button
+2026-03-07 23:39:11 [TestNG-tests-1] INFO  RegisterPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'register-submit')]]
+2026-03-07 23:39:14 [TestNG-tests-1] INFO  RegisterPage - User redirected to login page after registration: true
+2026-03-07 23:39:14 [TestNG-tests-1] INFO  HomePage - Navigate to Home Page: https://practicesoftwaretesting.com/
+2026-03-07 23:39:14 [TestNG-tests-1] INFO  HomePage - Navigate to Login Page: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //a[contains(@href, 'login')]]
+2026-03-07 23:39:14 [TestNG-tests-1] INFO  HomePage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //a[contains(@href, 'login')]]
+2026-03-07 23:39:14 [TestNG-tests-1] INFO  LoginPage - Log in user with email: 1772906950079aarav.sharma95@gmail.com
+2026-03-07 23:39:14 [TestNG-tests-1] INFO  LoginPage - Typing '1772906950079aarav.sharma95@gmail.com' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: email]'
+2026-03-07 23:39:15 [TestNG-tests-1] INFO  LoginPage - Typing 'Aarav@964' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: password]'
+2026-03-07 23:39:15 [TestNG-tests-1] INFO  LoginPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //input[contains(@data-test, 'login-submit')]]
+2026-03-07 23:39:19 [TestNG-tests-1] INFO  HomePage - User profile menu visible: true
+2026-03-07 23:39:19 [TestNG-tests-1] INFO  HomePage - Navigate to Home Page: https://practicesoftwaretesting.com/
+2026-03-07 23:39:19 [TestNG-tests-1] INFO  HomePage - Search for product: Safety Goggles
+2026-03-07 23:39:19 [TestNG-tests-1] INFO  HomePage - Typing 'Safety Goggles' into element: '[[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: search-query]'
+2026-03-07 23:39:19 [TestNG-tests-1] INFO  HomePage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'search-submit')]]
+2026-03-07 23:39:19 [TestNG-tests-1] INFO  ProductDetailsPage - Open product details: Safety Goggles
+2026-03-07 23:39:21 [TestNG-tests-1] INFO  ProductDetailsPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //a[contains(@href, '/product')]]
+2026-03-07 23:39:23 [TestNG-tests-1] INFO  ProductDetailsPage - Add product to cart: Safety Goggles
+2026-03-07 23:39:23 [TestNG-tests-1] INFO  ProductDetailsPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: btn-add-to-cart]
+2026-03-07 23:39:27 [TestNG-tests-1] INFO  ProductDetailsPage - Go to cart
+2026-03-07 23:39:27 [TestNG-tests-1] INFO  ProductDetailsPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //a[contains(@href, '/checkout')]]
+2026-03-07 23:39:29 [TestNG-tests-1] INFO  CheckoutPage - Proceed to checkout 1
+2026-03-07 23:39:29 [TestNG-tests-1] INFO  CheckoutPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'proceed-1')]]
+2026-03-07 23:39:29 [TestNG-tests-1] INFO  CheckoutPage - Proceed to checkout 2
+2026-03-07 23:39:29 [TestNG-tests-1] INFO  CheckoutPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'proceed-2')]]
+2026-03-07 23:39:29 [TestNG-tests-1] INFO  CheckoutPage - Proceed to checkout 3
+2026-03-07 23:39:29 [TestNG-tests-1] INFO  CheckoutPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'proceed-3')]]
+2026-03-07 23:39:30 [TestNG-tests-1] ERROR CheckoutPage - Failed to click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'proceed-3')]]
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button data-test="proceed-3" type="button" awnextstep="" class="btn btn-success" disabled="">...</button> is not clickable at point (951, 597). Other element would receive the click: <div class="float-end">...</div>
+  (Session info: chrome=145.0.7632.160)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [42ee1c4c87510167365ca6e63bd5558a, clickElement {id=f.D4B87B6B2B9FD3AC3FEFA0958C9DF5AB.d.EB044D2D047FB8B6FA288C432E66AF93.e.204}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\deven\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59550}, goog:processID: 22064, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59550/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'proceed-3')]]
+Session ID: 42ee1c4c87510167365ca6e63bd5558a
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy27.click(Unknown Source)
+	at com.toolshop.framework.base.BasePage.clickOnElement(BasePage.java:43)
+	at com.toolshop.framework.pages.CheckoutPage.proceedToCheckout3(CheckoutPage.java:63)
+	at com.toolshop.framework.tests.ProductCheckoutTest.verifyProductCheckout(ProductCheckoutTest.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-03-07 23:39:35 [TestNG-tests-1] INFO  CheckoutPage - Selecting payment type: Cash On Delivery
+2026-03-07 23:39:35 [TestNG-tests-1] INFO  CheckoutPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> id: payment-method]
+2026-03-07 23:39:35 [TestNG-tests-1] INFO  DropdownUtil - Select value 'Cash On Delivery' from dropdown
+2026-03-07 23:39:36 [TestNG-tests-1] ERROR DropdownUtil - Failed to select value 'Cash On Delivery' from dropdown
+org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Cash On Delivery
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:400)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:128)
+	at com.toolshop.framework.utils.DropdownUtil.selectByVisibleText(DropdownUtil.java:22)
+	at com.toolshop.framework.pages.CheckoutPage.selectPayment(CheckoutPage.java:75)
+	at com.toolshop.framework.tests.ProductCheckoutTest.verifyProductCheckout(ProductCheckoutTest.java:64)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-03-07 23:39:36 [TestNG-tests-1] INFO  CheckoutPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'finish')]]
+2026-03-07 23:39:37 [TestNG-tests-1] ERROR CheckoutPage - Failed to click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'finish')]]
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button data-test="finish" type="button" class="btn btn-success" disabled="">...</button> is not clickable at point (1002, 384). Other element would receive the click: <div class="float-end">...</div>
+  (Session info: chrome=145.0.7632.160)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [42ee1c4c87510167365ca6e63bd5558a, clickElement {id=f.D4B87B6B2B9FD3AC3FEFA0958C9DF5AB.d.EB044D2D047FB8B6FA288C432E66AF93.e.206}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\deven\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59550}, goog:processID: 22064, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59550/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'finish')]]
+Session ID: 42ee1c4c87510167365ca6e63bd5558a
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy27.click(Unknown Source)
+	at com.toolshop.framework.base.BasePage.clickOnElement(BasePage.java:43)
+	at com.toolshop.framework.pages.CheckoutPage.selectPayment(CheckoutPage.java:76)
+	at com.toolshop.framework.tests.ProductCheckoutTest.verifyProductCheckout(ProductCheckoutTest.java:64)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-03-07 23:39:41 [TestNG-tests-1] INFO  CheckoutPage - Click on element: [[ChromeDriver: chrome on windows (42ee1c4c87510167365ca6e63bd5558a)] -> xpath: //button[contains(@data-test, 'finish')]]
+2026-03-07 23:39:43 [TestNG-tests-1] INFO  CheckoutPage - Order placed success message displayed: true
+2026-03-07 23:39:43 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyProductCheckout
+2026-03-07 23:39:44 [TestNG-tests-1] INFO  TestListener - TEST STARTED: verifyUserLogout
+2026-03-07 23:39:44 [TestNG-tests-1] INFO  RegisterPage - Navigate to Register Page: https://practicesoftwaretesting.com/auth/register
+2026-03-07 23:39:47 [TestNG-tests-1] INFO  RegisterPage - Enter personal details: First Name [Aarav], Last Name [Sharma], Date Of Birth [1995-08-15], Phone [9876543210], E-Mail [aarav.sharma95@gmail.com]
+2026-03-07 23:39:47 [TestNG-tests-1] INFO  RegisterPage - Typing 'Aarav' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: first_name]'
+2026-03-07 23:39:47 [TestNG-tests-1] INFO  RegisterPage - Typing 'Sharma' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: last_name]'
+2026-03-07 23:39:47 [TestNG-tests-1] INFO  RegisterPage - Typing '1995-08-15' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: dob]'
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Typing '9876543210' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: phone]'
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Typing '1772906987636aarav.sharma95@gmail.com' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: email]'
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Typing 'Aarav@964' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: password]'
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Enter address details: Street [24 MG Road, Andheri East], Postal Code [400069], City [Mumbai], State [Maharashtra], Country [India]
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Typing '24 MG Road, Andheri East' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: street]'
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Typing '400069' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: postal_code]'
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Typing 'Mumbai' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: city]'
+2026-03-07 23:39:48 [TestNG-tests-1] INFO  RegisterPage - Typing 'Maharashtra' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: state]'
+2026-03-07 23:39:49 [TestNG-tests-1] INFO  DropdownUtil - Select value 'India' from dropdown
+2026-03-07 23:39:49 [TestNG-tests-1] INFO  RegisterPage - Click on Register button
+2026-03-07 23:39:49 [TestNG-tests-1] INFO  RegisterPage - Click on element: [[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> xpath: //button[contains(@data-test, 'register-submit')]]
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  RegisterPage - User redirected to login page after registration: true
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  HomePage - Navigate to Home Page: https://practicesoftwaretesting.com/
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  HomePage - Navigate to Login Page: [[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> xpath: //a[contains(@href, 'login')]]
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  HomePage - Click on element: [[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> xpath: //a[contains(@href, 'login')]]
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  LoginPage - Log in user with email: 1772906987636aarav.sharma95@gmail.com
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  LoginPage - Typing '1772906987636aarav.sharma95@gmail.com' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: email]'
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  LoginPage - Typing 'Aarav@964' into element: '[[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: password]'
+2026-03-07 23:39:51 [TestNG-tests-1] INFO  LoginPage - Click on element: [[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> xpath: //input[contains(@data-test, 'login-submit')]]
+2026-03-07 23:39:55 [TestNG-tests-1] INFO  HomePage - User profile menu visible: true
+2026-03-07 23:39:55 [TestNG-tests-1] INFO  HomePage - Navigate to Home Page: https://practicesoftwaretesting.com/
+2026-03-07 23:39:56 [TestNG-tests-1] INFO  HomePage - Log out user
+2026-03-07 23:39:57 [TestNG-tests-1] INFO  HomePage - Click on element: [[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> id: menu]
+2026-03-07 23:39:57 [TestNG-tests-1] INFO  HomePage - Click on element: [[ChromeDriver: chrome on windows (cb50c3812e56fb7bcf385f3c5154733f)] -> xpath: //a[contains(@data-test, 'sign-out')]]
+2026-03-07 23:39:57 [TestNG-tests-1] INFO  HomePage - User profile menu visible: true
+2026-03-07 23:39:57 [TestNG-tests-1] INFO  TestListener - TEST PASSED: verifyUserLogout
+2026-03-07 23:39:58 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:01 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['tesT@User01.26']
+2026-03-07 23:40:01 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:01 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:04 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.02'], Password: ['tesT@User02.26']
+2026-03-07 23:40:04 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:04 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:07 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['wrong.user'], Password: ['tesT@User01.26']
+2026-03-07 23:40:07 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:07 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:09 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['invalid_user'], Password: ['tesT@User01.26']
+2026-03-07 23:40:09 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:09 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:11 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['wrongPassword']
+2026-03-07 23:40:11 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:11 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:12 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['123456']
+2026-03-07 23:40:12 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:12 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:15 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: [''], Password: ['tesT@User01.26']
+2026-03-07 23:40:15 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:15 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:19 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['']
+2026-03-07 23:40:19 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:19 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:20 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: [''], Password: ['']
+2026-03-07 23:40:20 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:20 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:21 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['null'], Password: ['tesT@User01.26']
+2026-03-07 23:40:21 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:21 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:23 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['null']
+2026-03-07 23:40:23 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:23 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:26 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['null'], Password: ['null']
+2026-03-07 23:40:26 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:26 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:29 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: [''], Password: ['null']
+2026-03-07 23:40:29 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:29 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:33 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['null'], Password: ['']
+2026-03-07 23:40:33 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:33 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:34 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: [' '], Password: ['tesT@User01.26']
+2026-03-07 23:40:34 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:34 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:37 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: [' ']
+2026-03-07 23:40:37 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:37 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:40 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: [' '], Password: [' ']
+2026-03-07 23:40:40 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:40 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:41 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: [' test.user.01'], Password: ['tesT@User01.26']
+2026-03-07 23:40:41 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:41 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:44 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['  test.user.01'], Password: ['tesT@User01.26']
+2026-03-07 23:40:44 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:44 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:45 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01 '], Password: ['tesT@User01.26']
+2026-03-07 23:40:45 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:45 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:47 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01  '], Password: ['tesT@User01.26']
+2026-03-07 23:40:47 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:47 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:49 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: [' tesT@User01.26']
+2026-03-07 23:40:49 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:49 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:51 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['tesT@User01.26 ']
+2026-03-07 23:40:51 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:51 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:53 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['TEST.USER.01'], Password: ['tesT@User01.26']
+2026-03-07 23:40:53 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:53 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:55 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['TEST@USER01.26']
+2026-03-07 23:40:55 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:55 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:40:58 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test@user!'], Password: ['tesT@User01.26']
+2026-03-07 23:40:58 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:40:58 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:41:00 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['@@@@@@']
+2026-03-07 23:41:00 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:41:00 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:41:03 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['verylongusernametestautomationframework'], Password: ['tesT@User01.26']
+2026-03-07 23:41:03 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:41:03 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:41:07 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['verylongpasswordautomationframework123456']
+2026-03-07 23:41:07 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:41:07 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:41:08 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['' OR '1'='1'], Password: ['tesT@User01.26']
+2026-03-07 23:41:08 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:41:08 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:41:10 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['' OR '1'='1']
+2026-03-07 23:41:10 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:41:10 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:41:13 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['<script>'], Password: ['tesT@User01.26']
+2026-03-07 23:41:13 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:41:13 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleLoginTest
+2026-03-07 23:41:15 [TestNG-tests-1] INFO  UserLoginTests - Logging application with Login Name: ['test.user.01'], Password: ['<script>alert(1)</script>']
+2026-03-07 23:41:15 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleLoginTest
+2026-03-07 23:41:15 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:17 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['hammer']
+2026-03-07 23:41:17 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:17 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:20 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['screwdriver']
+2026-03-07 23:41:20 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:20 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:23 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['pliers']
+2026-03-07 23:41:23 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:23 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:25 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['wrench']
+2026-03-07 23:41:25 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:25 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:26 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['ham']
+2026-03-07 23:41:26 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:26 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:28 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['screw']
+2026-03-07 23:41:28 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:28 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:29 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['plier']
+2026-03-07 23:41:29 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:29 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:31 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['HAMMER']
+2026-03-07 23:41:31 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:31 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:32 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['Hammer']
+2026-03-07 23:41:32 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:32 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:34 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['hAmMeR']
+2026-03-07 23:41:34 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:34 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:35 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: [' hammer']
+2026-03-07 23:41:35 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:35 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:37 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['hammer ']
+2026-03-07 23:41:37 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:37 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:39 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: [' hammer ']
+2026-03-07 23:41:39 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:39 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:41 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['drill machine']
+2026-03-07 23:41:41 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:41 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:43 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['electric drill']
+2026-03-07 23:41:43 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:43 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:45 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['123']
+2026-03-07 23:41:45 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:45 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:48 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['tool 123']
+2026-03-07 23:41:48 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:48 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:49 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['@#$%']
+2026-03-07 23:41:49 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:49 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:51 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['hammer!']
+2026-03-07 23:41:51 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:51 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:53 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['*tool*']
+2026-03-07 23:41:53 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:53 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:55 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['']
+2026-03-07 23:41:55 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:55 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:57 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['null']
+2026-03-07 23:41:57 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:57 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:41:58 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: [' ']
+2026-03-07 23:41:58 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:41:58 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:42:00 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['   ']
+2026-03-07 23:42:00 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:42:00 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:42:01 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['verylongproductnamefortestingsearchfunctionalityautomationframeworktest']
+2026-03-07 23:42:01 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:42:01 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:42:02 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['' OR '1'='1']
+2026-03-07 23:42:02 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:42:02 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:42:04 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['DROP TABLE products']
+2026-03-07 23:42:04 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:42:04 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:42:05 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['<script>alert(1)</script>']
+2026-03-07 23:42:05 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:42:05 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:42:07 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['工具']
+2026-03-07 23:42:07 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:42:07 [TestNG-tests-1] INFO  TestListener - TEST STARTED: multipleProductSearch
+2026-03-07 23:42:10 [TestNG-tests-1] INFO  SearchProductTests - Search for product Name: ['продукт']
+2026-03-07 23:42:10 [TestNG-tests-1] INFO  TestListener - TEST PASSED: multipleProductSearch
+2026-03-07 23:42:10 [TestNG-tests-1] INFO  TestListener - TEST SUITE FINISHED

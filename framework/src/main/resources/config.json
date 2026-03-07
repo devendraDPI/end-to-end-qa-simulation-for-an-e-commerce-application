@@ -1,0 +1,8 @@
+{
+    "environment": "qa",
+    "baseUrl": "https://practicesoftwaretesting.com/",
+    "registerUrl": "https://practicesoftwaretesting.com/auth/register",
+    "loginUrl": "https://practicesoftwaretesting.com/auth/login",
+    "defaultBrowser": "edge",
+    "timeout": 10
+}
